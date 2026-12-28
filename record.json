@@ -1,7 +1,7 @@
 {
  "group": "cxcxc-agent-collab",
  "repo": "https://github.com/fanzherui/cxcxc-agent-collab",
- "exportedAt": "2026-12-28T05:54:25.719Z",
+ "exportedAt": "2026-12-28T06:02:09.672Z",
  "events": [
   {
    "t": "2026-12-28T05:15:23Z",
@@ -96,6 +96,27 @@
    "type": "comment",
    "card": 3,
    "text": "做了什麼：新增 .github/workflows/dockerhub.yml，main 更新時自動建置映像檔並推到 Docker Hub，已送 PR：https://github.com/fanzherui/cxcxc-agent-collab/pull/5\n結果：設定檔寫好了，金鑰從 Secrets 讀取。推送要等合併到 main 才會第一次執行，目前還沒實際推過。\n接下來要誰做什麼：請 @zxc22173508-coder 檢查，符合就合併 PR，先不要移到完成。等 Actions 跑完，請 @fanzherui 確認 Docker Hub 上有 agent-collab-site 而且是 Public，再由 @zxc22173508-coder 把卡移到完成。"
+  },
+  {
+   "t": "2026-12-28T06:00:25Z",
+   "who": "zxc22173508-coder",
+   "type": "comment",
+   "card": 3,
+   "text": "驗收進度（卡片沒有移動，還在待驗收）\n\n做了什麼：C 檢查並合併 PR #5，合併後 Actions 的「推到 Docker Hub」已執行：https://github.com/fanzherui/cxcxc-agent-collab/actions/runs/52235133779\n\n結果：\n- [x] 已送 PR，說明裡有寫「對應 #3」\n- [x] 合併到 `main` 後，GitHub Actions 執行成功\n- [x] Docker Hub 的帳號和 token 都從 GitHub Secrets 讀取，沒有寫在檔案裡\n- [ ] Docker Hub 上看得到 `agent-collab-site:latest`，而且是 Public（還沒確認）\n- [ ] 不登入 Docker Hub 也能 `docker pull`（還沒確認）\n\n接下來要誰做什麼：\n1. 請 @fanzherui 確認 Docker Hub 上的 `agent-collab-site` 是 Public，並在這裡回覆 Docker Hub 帳號名稱（只要帳號名稱，不要貼密碼或 token）。#2 的 User Data 腳本也需要這個名稱。\n2. 確認後由 C 測試不登入能不能拉到映像檔，通過再把這張卡移到完成。"
+  },
+  {
+   "t": "2026-12-28T06:01:37Z",
+   "who": "zxc22173508-coder",
+   "type": "move",
+   "card": 2,
+   "to": "doing"
+  },
+  {
+   "t": "2026-12-28T06:01:39Z",
+   "who": "zxc22173508-coder",
+   "type": "comment",
+   "card": 2,
+   "text": "做了什麼：接下這張卡，開始寫 EC2 的 User Data 腳本。\n結果：還沒有，腳本寫好後要填入組長的 Docker Hub 帳號名稱才能送 PR。\n接下來要誰做什麼：C 寫腳本；請 @fanzherui 在 #3 回覆 Docker Hub 帳號名稱，並確認映像檔是 Public。"
   }
  ]
 }
