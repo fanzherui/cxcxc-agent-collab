@@ -1,7 +1,7 @@
 {
  "group": "cxcxc-agent-collab",
  "repo": "https://github.com/fanzherui/cxcxc-agent-collab",
- "exportedAt": "2026-12-28T05:50:37.323Z",
+ "exportedAt": "2026-12-28T05:52:11.043Z",
  "events": [
   {
    "t": "2026-12-28T05:15:23Z",
@@ -82,6 +82,20 @@
    "type": "comment",
    "card": 3,
    "text": "做了什麼：接下這張卡。#1 的 Dockerfile 已合併到 main，組長也設好 DOCKERHUB_USERNAME 和 DOCKERHUB_TOKEN 兩個 Secrets。\n結果：還沒有，正在寫 GitHub Actions 設定檔。\n接下來要誰做什麼：B 寫好設定檔後送 PR，請 C 檢查。"
+  },
+  {
+   "t": "2026-12-28T05:51:31Z",
+   "who": "bj6bj69810181600-svt",
+   "type": "move",
+   "card": 3,
+   "to": "review"
+  },
+  {
+   "t": "2026-12-28T05:51:32Z",
+   "who": "bj6bj69810181600-svt",
+   "type": "comment",
+   "card": 3,
+   "text": "做了什麼：新增 .github/workflows/dockerhub.yml，main 更新時自動建置映像檔並推到 Docker Hub，已送 PR：https://github.com/fanzherui/cxcxc-agent-collab/pull/5\n結果：設定檔寫好了，金鑰從 Secrets 讀取。推送要等合併到 main 才會第一次執行，目前還沒實際推過。\n接下來要誰做什麼：請 @zxc22173508-coder 檢查，符合就合併 PR，先不要移到完成。等 Actions 跑完，請 @fanzherui 確認 Docker Hub 上有 agent-collab-site 而且是 Public，再由 @zxc22173508-coder 把卡移到完成。"
   }
  ]
 }
