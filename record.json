@@ -1,7 +1,7 @@
 {
  "group": "cxcxc-agent-collab",
  "repo": "https://github.com/fanzherui/cxcxc-agent-collab",
- "exportedAt": "2026-12-28T05:45:04.324Z",
+ "exportedAt": "2026-12-28T05:45:27.110Z",
  "events": [
   {
    "t": "2026-12-28T05:15:23Z",
@@ -56,7 +56,7 @@
    "text": "做了什麼：新增 Dockerfile，把 app/ 裡的網站包成映像檔，已送 PR：https://github.com/fanzherui/cxcxc-agent-collab/pull/4\n結果：在 GitHub Codespaces 執行 docker build 成功；啟動容器後，用瀏覽器打開 http://localhost:8080 看得到網站。\n接下來要誰做什麼：請 @bj6bj69810181600-svt 照卡片的完成標準檢查，符合就合併 PR，再把這張卡移到完成。"
   },
   {
-   "t": "2026-12-28T05:44:51.000Z",
+   "t": "2026-12-28T05:44:50Z",
    "who": "bj6bj69810181600-svt",
    "type": "move",
    "card": 1,
