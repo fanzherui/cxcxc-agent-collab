@@ -1,7 +1,7 @@
 {
  "group": "cxcxc-agent-collab",
  "repo": "https://github.com/fanzherui/cxcxc-agent-collab",
- "exportedAt": "2026-12-28T05:16:14.228Z",
+ "exportedAt": "2026-12-28T05:29:55.412Z",
  "events": [
   {
    "t": "2026-12-28T05:15:23Z",
@@ -10,6 +10,14 @@
    "card": 1,
    "title": "寫 Dockerfile，把網站包成映像檔",
    "to": "fanzherui"
+  },
+  {
+   "t": "2026-12-28T05:29:25Z",
+   "who": "fanzherui",
+   "type": "open",
+   "card": 2,
+   "title": "開 EC2，把 B 推好的映像檔跑起來",
+   "to": "zxc22173508-coder"
   }
  ]
 }
