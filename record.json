@@ -1,6 +1,15 @@
 {
  "group": "cxcxc-agent-collab",
  "repo": "https://github.com/fanzherui/cxcxc-agent-collab",
- "exportedAt": "2026-12-28T05:03:29.239Z",
- "events": []
+ "exportedAt": "2026-12-28T05:15:50.001Z",
+ "events": [
+  {
+   "t": "2026-12-28T05:15:23Z",
+   "who": "bj6bj69810181600-svt",
+   "type": "open",
+   "card": 1,
+   "title": "寫 Dockerfile，把網站包成映像檔",
+   "to": "fanzherui"
+  }
+ ]
 }
