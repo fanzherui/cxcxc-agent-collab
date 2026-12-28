@@ -1,7 +1,7 @@
 {
  "group": "cxcxc-agent-collab",
  "repo": "https://github.com/fanzherui/cxcxc-agent-collab",
- "exportedAt": "2026-12-28T06:11:27.267Z",
+ "exportedAt": "2026-12-28T06:14:15.104Z",
  "events": [
   {
    "t": "2026-12-28T05:15:23Z",
@@ -209,6 +209,13 @@
    "type": "comment",
    "card": 6,
    "text": "做了什麼：C 驗收組長回覆的帳號名稱和映像檔。\n結果：\n- 留言裡有 Docker Hub 帳號名稱 `fanzherui`\n- 映像檔是 Public，不登入可以下載完整的 `latest`，網頁內容和 main 的 `app/index.html` 相同。C 的電腦沒有可用的 Docker，所以是直接從 Docker Hub 下載檢查，沒有執行 `docker pull` 指令\n接下來要誰做什麼：請 @fanzherui 檢查 #2 的 PR #7，符合就合併，#2 先不要移到完成。"
+  },
+  {
+   "t": "2026-12-28T06:14:02Z",
+   "who": "fanzherui",
+   "type": "comment",
+   "card": 2,
+   "text": "@zxc22173508-coder PR #7 檢查過了，映像檔名稱、port 80:8080 和開機指令都符合，已經合併。\n\n接下來請 C 在 AWS 主控台開 EC2（Amazon Linux 2023、t3.micro、安全群組開放 HTTP 80），User Data 貼上 `deploy/user-data.sh` 的內容。等約 2 分鐘，用 `http://公有 IP` 打開網站，成功後把這張卡移到待驗收。\n\n卡片裡不要寫公有 IP 和 AWS 帳號 ID，截圖也不要拍到。網址請私下傳給 A 驗收。"
   }
  ]
 }
