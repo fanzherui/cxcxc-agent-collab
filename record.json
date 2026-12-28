@@ -1,7 +1,7 @@
 {
  "group": "cxcxc-agent-collab",
  "repo": "https://github.com/fanzherui/cxcxc-agent-collab",
- "exportedAt": "2026-12-28T06:02:09.672Z",
+ "exportedAt": "2026-12-28T06:04:28.158Z",
  "events": [
   {
    "t": "2026-12-28T05:15:23Z",
@@ -117,6 +117,28 @@
    "type": "comment",
    "card": 2,
    "text": "做了什麼：接下這張卡，開始寫 EC2 的 User Data 腳本。\n結果：還沒有，腳本寫好後要填入組長的 Docker Hub 帳號名稱才能送 PR。\n接下來要誰做什麼：C 寫腳本；請 @fanzherui 在 #3 回覆 Docker Hub 帳號名稱，並確認映像檔是 Public。"
+  },
+  {
+   "t": "2026-12-28T06:03:58Z",
+   "who": "zxc22173508-coder",
+   "type": "open",
+   "card": 6,
+   "title": "確認映像檔是 Public，並回覆 Docker Hub 帳號名稱",
+   "to": "fanzherui"
+  },
+  {
+   "t": "2026-12-28T06:04:03Z",
+   "who": "zxc22173508-coder",
+   "type": "move",
+   "card": 2,
+   "to": "block"
+  },
+  {
+   "t": "2026-12-28T06:04:05Z",
+   "who": "zxc22173508-coder",
+   "type": "comment",
+   "card": 2,
+   "text": "做了什麼：User Data 腳本已寫好，語法檢查通過；已另開 #6 請組長協助。\n結果：腳本還缺組長的 Docker Hub 帳號名稱，還不能送 PR，也還沒在 EC2 上執行過。\n接下來要誰做什麼：請 @fanzherui 處理 #6；回覆後由 C 填好腳本、送 PR。"
   }
  ]
 }
