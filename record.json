@@ -1,7 +1,7 @@
 {
  "group": "cxcxc-agent-collab",
  "repo": "https://github.com/fanzherui/cxcxc-agent-collab",
- "exportedAt": "2026-12-28T05:45:27.110Z",
+ "exportedAt": "2026-12-28T05:50:37.323Z",
  "events": [
   {
    "t": "2026-12-28T05:15:23Z",
@@ -68,6 +68,20 @@
    "type": "comment",
    "card": 1,
    "text": "做了什麼：B 在自己的電腦照完成標準驗收 A 的 Dockerfile，並合併 PR #4。\n結果：docker build 成功；容器跑起來後，用瀏覽器打開 http://localhost:8080 看得到網站，內容和 app/index.html 相同；PR 說明有寫「對應 #1」。三項都符合。\n接下來要誰做什麼：B 接 #3，寫 GitHub Actions 把映像檔推到 Docker Hub。"
+  },
+  {
+   "t": "2026-12-28T05:50:09Z",
+   "who": "bj6bj69810181600-svt",
+   "type": "move",
+   "card": 3,
+   "to": "doing"
+  },
+  {
+   "t": "2026-12-28T05:50:10Z",
+   "who": "bj6bj69810181600-svt",
+   "type": "comment",
+   "card": 3,
+   "text": "做了什麼：接下這張卡。#1 的 Dockerfile 已合併到 main，組長也設好 DOCKERHUB_USERNAME 和 DOCKERHUB_TOKEN 兩個 Secrets。\n結果：還沒有，正在寫 GitHub Actions 設定檔。\n接下來要誰做什麼：B 寫好設定檔後送 PR，請 C 檢查。"
   }
  ]
 }
