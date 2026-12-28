@@ -1,7 +1,7 @@
 {
  "group": "cxcxc-agent-collab",
  "repo": "https://github.com/fanzherui/cxcxc-agent-collab",
- "exportedAt": "2026-12-28T06:08:43.567Z",
+ "exportedAt": "2026-12-28T06:10:00.701Z",
  "events": [
   {
    "t": "2026-12-28T05:15:23Z",
@@ -167,6 +167,20 @@
    "type": "comment",
    "card": 6,
    "text": "做了什麼：確認 Docker Hub 上的 `agent-collab-site` 是 Public，並在沒有登入的情況下，從 Docker Hub 完整下載 `latest` 映像檔。\n結果：\n- Docker Hub 帳號名稱：`fanzherui`\n- 映像檔：`fanzherui/agent-collab-site:latest`\n- 不登入也能下載，裡面的網頁和 main 的 `app/index.html` 相同。我的電腦沒有 Docker，所以是直接向 Docker Hub 下載來檢查，沒有執行 `docker pull` 指令。\n接下來要誰做什麼：請 @zxc22173508-coder 執行 `docker pull fanzherui/agent-collab-site:latest` 驗收，符合就把這張卡移到完成，再接著做 #2。"
+  },
+  {
+   "t": "2026-12-28T06:09:31Z",
+   "who": "zxc22173508-coder",
+   "type": "move",
+   "card": 2,
+   "to": "doing"
+  },
+  {
+   "t": "2026-12-28T06:09:33Z",
+   "who": "zxc22173508-coder",
+   "type": "comment",
+   "card": 2,
+   "text": "做了什麼：組長已在 #6 回覆帳號名稱，解開卡住；填好 User Data 腳本並送 PR：https://github.com/fanzherui/cxcxc-agent-collab/pull/7\n結果：語法檢查通過，不登入也能下載完整映像檔。還沒在 EC2 上執行過。\n接下來要誰做什麼：請 @fanzherui 檢查 PR，符合就合併，這張卡先不要移到完成。合併後由 C 開 EC2，確認網站打得開再移到待驗收。"
   }
  ]
 }
