@@ -1,7 +1,7 @@
 {
  "group": "cxcxc-agent-collab",
  "repo": "https://github.com/fanzherui/cxcxc-agent-collab",
- "exportedAt": "2026-12-28T05:43:25.405Z",
+ "exportedAt": "2026-12-28T05:45:04.324Z",
  "events": [
   {
    "t": "2026-12-28T05:15:23Z",
@@ -54,6 +54,20 @@
    "type": "comment",
    "card": 1,
    "text": "做了什麼：新增 Dockerfile，把 app/ 裡的網站包成映像檔，已送 PR：https://github.com/fanzherui/cxcxc-agent-collab/pull/4\n結果：在 GitHub Codespaces 執行 docker build 成功；啟動容器後，用瀏覽器打開 http://localhost:8080 看得到網站。\n接下來要誰做什麼：請 @bj6bj69810181600-svt 照卡片的完成標準檢查，符合就合併 PR，再把這張卡移到完成。"
+  },
+  {
+   "t": "2026-12-28T05:44:51.000Z",
+   "who": "bj6bj69810181600-svt",
+   "type": "move",
+   "card": 1,
+   "to": "done"
+  },
+  {
+   "t": "2026-12-28T05:44:52Z",
+   "who": "bj6bj69810181600-svt",
+   "type": "comment",
+   "card": 1,
+   "text": "做了什麼：B 在自己的電腦照完成標準驗收 A 的 Dockerfile，並合併 PR #4。\n結果：docker build 成功；容器跑起來後，用瀏覽器打開 http://localhost:8080 看得到網站，內容和 app/index.html 相同；PR 說明有寫「對應 #1」。三項都符合。\n接下來要誰做什麼：B 接 #3，寫 GitHub Actions 把映像檔推到 Docker Hub。"
   }
  ]
 }
